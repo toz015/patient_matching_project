@@ -1,0 +1,710 @@
+[
+  {
+    "patient_id": "Z2000011",
+    "age": 69,
+    "sex": "male",
+    "primary_diagnosis": "anaplastic astrocytoma",
+    "all_medications": [
+      "bevacizumab",
+      "dexamethasone",
+      "lacosamide",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "balance difficulty",
+      "mild left-sided weakness",
+      "nausea",
+      "visual disturbance"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "refer to neurosurgery for evaluation",
+      "refer to radiation oncology",
+      "repeat labs in 4 weeks",
+      "start bevacizumab"
+    ],
+    "visit_count": 7,
+    "first_visit": "2018-04-30",
+    "last_visit": "2025-11-26",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 04/30/2018. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 69-year-old male with history of anaplastic astrocytoma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: start bevacizumab. KPS assessed at 80. This is synthetic test data for development only. Patient synthetic ID: Z2000011.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 03/19/2020. Attending Physician: LEE, SARAH M.D.. Patient is a synthetic 69-year-old male with history of anaplastic astrocytoma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. Patient reports breakthrough seizures despite current anticonvulsant therapy. This is synthetic test data for development only. Patient synthetic ID: Z2000011.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 04/22/2020. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 69-year-old male with history of anaplastic astrocytoma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: bevacizumab. Assessment: clinically stable at this visit. Plan: repeat labs in 4 weeks. ECOG performance status 3. This is synthetic test data for development only. Patient synthetic ID: Z2000011.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 05/12/2022. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 69-year-old male with history of anaplastic astrocytoma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: none. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. This is synthetic test data for development only. Patient synthetic ID: Z2000011.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 11/06/2022. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 69-year-old male with history of anaplastic astrocytoma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: dexamethasone. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. KPS assessed at 80. This is synthetic test data for development only. Patient synthetic ID: Z2000011.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 08/22/2024. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 69-year-old male with history of anaplastic astrocytoma. Chief complaint: follow-up evaluation. Interval history notable for visual disturbance. Medication: lacosamide. Assessment: clinically stable at this visit. Plan: repeat labs in 4 weeks. ECOG performance status 3. This is synthetic test data for development only. Patient synthetic ID: Z2000011.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 11/26/2025. Attending Physician: LEE, SARAH M.D.. Patient is a synthetic 69-year-old male with history of anaplastic astrocytoma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: bevacizumab. Assessment: clinically stable at this visit. Plan: refer to neurosurgery for evaluation. KPS assessed at 80. This is synthetic test data for development only. Patient synthetic ID: Z2000011.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 69 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'anaplastic astrocytoma' matches primary_diagnosis: 'anaplastic astrocytoma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'anaplastic astrocytoma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'anaplastic astrocytoma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000016",
+    "age": 18,
+    "sex": "male",
+    "primary_diagnosis": "oligodendroglioma",
+    "all_medications": [
+      "bevacizumab",
+      "dexamethasone",
+      "lacosamide",
+      "ondansetron",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "headache",
+      "mild left-sided weakness",
+      "nausea",
+      "seizure"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "continue surveillance MRI",
+      "refer to neurosurgery for evaluation",
+      "refer to radiation oncology",
+      "repeat labs in 4 weeks"
+    ],
+    "visit_count": 7,
+    "first_visit": "2019-02-20",
+    "last_visit": "2025-09-15",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 02/20/2019. Attending Physician: LEE, SARAH M.D.. Patient is a synthetic 18-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for seizure. Medication: none. Assessment: clinically stable at this visit. Plan: continue surveillance MRI. KPS assessed at 50, declining functional status. This is synthetic test data for development only. Patient synthetic ID: Z2000016.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 04/01/2022. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 18-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for headache. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: continue surveillance MRI. ECOG performance status 3. This is synthetic test data for development only. Patient synthetic ID: Z2000016.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 08/23/2022. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 18-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for headache. Medication: none. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. Patient is pregnant, discussed treatment options. This is synthetic test data for development only. Patient synthetic ID: Z2000016.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 09/15/2022. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 18-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: bevacizumab. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. Patient is pregnant, discussed treatment options. This is synthetic test data for development only. Patient synthetic ID: Z2000016.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 02/15/2024. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 18-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for headache. Medication: lacosamide. Assessment: clinically stable at this visit. Plan: refer to neurosurgery for evaluation. KPS assessed at 50, declining functional status. This is synthetic test data for development only. Patient synthetic ID: Z2000016.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 06/25/2024. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 18-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: dexamethasone. Assessment: clinically stable at this visit. Plan: repeat labs in 4 weeks. This is synthetic test data for development only. Patient synthetic ID: Z2000016.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 09/15/2025. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 18-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for headache. Medication: ondansetron. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. Labs show elevated liver enzymes, monitoring closely. This is synthetic test data for development only. Patient synthetic ID: Z2000016.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 18 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'oligodendroglioma' matches primary_diagnosis: 'oligodendroglioma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'oligodendroglioma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'oligodendroglioma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000023",
+    "age": 38,
+    "sex": "male",
+    "primary_diagnosis": "glioblastoma",
+    "all_medications": [
+      "levetiracetam",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "balance difficulty",
+      "fatigue",
+      "headache",
+      "memory difficulty",
+      "nausea"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "continue temozolomide",
+      "follow up in 8 weeks",
+      "refer to radiation oncology",
+      "start bevacizumab"
+    ],
+    "visit_count": 5,
+    "first_visit": "2021-04-26",
+    "last_visit": "2025-02-26",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 04/26/2021. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 38-year-old male with history of glioblastoma. Chief complaint: follow-up evaluation. Interval history notable for memory difficulty. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: continue temozolomide. Labs show elevated liver enzymes, monitoring closely. This is synthetic test data for development only. Patient synthetic ID: Z2000023.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 04/02/2022. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 38-year-old male with history of glioblastoma. Chief complaint: follow-up evaluation. Interval history notable for headache. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. ECOG performance status 1. This is synthetic test data for development only. Patient synthetic ID: Z2000023.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 02/03/2023. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 38-year-old male with history of glioblastoma. Chief complaint: follow-up evaluation. Interval history notable for fatigue. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: start bevacizumab. ECOG performance status 1. This is synthetic test data for development only. Patient synthetic ID: Z2000023.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 01/28/2024. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 38-year-old male with history of glioblastoma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. Patient reports breakthrough seizures despite current anticonvulsant therapy. This is synthetic test data for development only. Patient synthetic ID: Z2000023.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 02/26/2025. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 38-year-old male with history of glioblastoma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: levetiracetam. Assessment: clinically stable at this visit. Plan: follow up in 8 weeks. Patient is pregnant, discussed treatment options. This is synthetic test data for development only. Patient synthetic ID: Z2000023.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 38 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'glioblastoma' matches primary_diagnosis: 'glioblastoma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'glioblastoma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'glioblastoma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000029",
+    "age": 63,
+    "sex": "female",
+    "primary_diagnosis": "low grade glioma",
+    "all_medications": [
+      "bevacizumab",
+      "dexamethasone",
+      "lacosamide",
+      "levetiracetam",
+      "ondansetron",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "balance difficulty",
+      "headache",
+      "memory difficulty",
+      "mild left-sided weakness",
+      "nausea",
+      "seizure"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "continue surveillance MRI",
+      "refer to neurosurgery for evaluation",
+      "refer to radiation oncology",
+      "repeat labs in 4 weeks",
+      "start bevacizumab"
+    ],
+    "visit_count": 7,
+    "first_visit": "2018-09-16",
+    "last_visit": "2025-03-20",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 09/16/2018. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 63-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for headache. Medication: levetiracetam. Assessment: clinically stable at this visit. Plan: start bevacizumab. This is synthetic test data for development only. Patient synthetic ID: Z2000029.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 07/28/2019. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 63-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for seizure. Medication: none. Assessment: clinically stable at this visit. Plan: repeat labs in 4 weeks. ECOG performance status 3. This is synthetic test data for development only. Patient synthetic ID: Z2000029.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 03/01/2020. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 63-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: lacosamide. Assessment: clinically stable at this visit. Plan: refer to neurosurgery for evaluation. MRI shows stable residual enhancing mass measuring 2.3 cm. This is synthetic test data for development only. Patient synthetic ID: Z2000029.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 11/29/2022. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 63-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: dexamethasone. Assessment: clinically stable at this visit. Plan: continue surveillance MRI. This is synthetic test data for development only. Patient synthetic ID: Z2000029.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 06/27/2023. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 63-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for memory difficulty. Medication: bevacizumab. Assessment: clinically stable at this visit. Plan: refer to neurosurgery for evaluation. Patient reports breakthrough seizures despite current anticonvulsant therapy. This is synthetic test data for development only. Patient synthetic ID: Z2000029.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 08/25/2024. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 63-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for memory difficulty. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. Labs reviewed: CBC and CMP within normal limits. This is synthetic test data for development only. Patient synthetic ID: Z2000029.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 03/20/2025. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 63-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: ondansetron. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. MRI shows stable residual enhancing mass measuring 2.3 cm. This is synthetic test data for development only. Patient synthetic ID: Z2000029.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 63 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000030",
+    "age": 26,
+    "sex": "male",
+    "primary_diagnosis": "low grade glioma",
+    "all_medications": [
+      "dexamethasone",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "balance difficulty",
+      "fatigue",
+      "mild left-sided weakness"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "continue temozolomide",
+      "refer to radiation oncology"
+    ],
+    "visit_count": 4,
+    "first_visit": "2019-04-11",
+    "last_visit": "2025-11-18",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 04/11/2019. Attending Physician: LEE, SARAH M.D.. Patient is a synthetic 26-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for fatigue. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. KPS assessed at 50, declining functional status. This is synthetic test data for development only. Patient synthetic ID: Z2000030.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 09/04/2020. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 26-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. Patient is currently enrolled in a separate immunotherapy trial. This is synthetic test data for development only. Patient synthetic ID: Z2000030.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 05/14/2023. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 26-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: dexamethasone. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. Patient reports breakthrough seizures despite current anticonvulsant therapy. This is synthetic test data for development only. Patient synthetic ID: Z2000030.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 11/18/2025. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 26-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: continue temozolomide. MRI shows stable residual enhancing mass measuring 2.3 cm. This is synthetic test data for development only. Patient synthetic ID: Z2000030.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 26 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000031",
+    "age": 67,
+    "sex": "female",
+    "primary_diagnosis": "low grade glioma",
+    "all_medications": [
+      "ondansetron",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "mild left-sided weakness",
+      "nausea",
+      "visual disturbance"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "continue temozolomide",
+      "refer to neurosurgery for evaluation"
+    ],
+    "visit_count": 4,
+    "first_visit": "2018-12-25",
+    "last_visit": "2022-12-31",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 12/25/2018. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 67-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: none. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. MRI shows stable residual enhancing mass measuring 2.3 cm. This is synthetic test data for development only. Patient synthetic ID: Z2000031.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 12/10/2021. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 67-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for visual disturbance. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: refer to neurosurgery for evaluation. Patient reports seizures are well controlled on current medication. This is synthetic test data for development only. Patient synthetic ID: Z2000031.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 12/25/2022. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 67-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for visual disturbance. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: continue temozolomide. Patient is pregnant, discussed treatment options. This is synthetic test data for development only. Patient synthetic ID: Z2000031.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 12/31/2022. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 67-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: ondansetron. Assessment: clinically stable at this visit. Plan: continue temozolomide. Patient reports seizures are well controlled on current medication. This is synthetic test data for development only. Patient synthetic ID: Z2000031.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 67 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000033",
+    "age": 56,
+    "sex": "male",
+    "primary_diagnosis": "glioblastoma",
+    "all_medications": [
+      "bevacizumab",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "balance difficulty",
+      "fatigue",
+      "nausea"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "continue temozolomide",
+      "refer to radiation oncology"
+    ],
+    "visit_count": 3,
+    "first_visit": "2021-07-03",
+    "last_visit": "2024-05-19",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 07/03/2021. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 56-year-old male with history of glioblastoma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: bevacizumab. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. Patient is pregnant, discussed treatment options. This is synthetic test data for development only. Patient synthetic ID: Z2000033.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 06/20/2023. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 56-year-old male with history of glioblastoma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: bevacizumab. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. KPS assessed at 50, declining functional status. This is synthetic test data for development only. Patient synthetic ID: Z2000033.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 05/19/2024. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 56-year-old male with history of glioblastoma. Chief complaint: follow-up evaluation. Interval history notable for fatigue. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: continue temozolomide. Labs reviewed: CBC and CMP within normal limits. This is synthetic test data for development only. Patient synthetic ID: Z2000033.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 56 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'glioblastoma' matches primary_diagnosis: 'glioblastoma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'glioblastoma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'glioblastoma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000034",
+    "age": 25,
+    "sex": "male",
+    "primary_diagnosis": "oligodendroglioma",
+    "all_medications": [
+      "ondansetron",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "memory difficulty",
+      "mild left-sided weakness",
+      "seizure"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "refer to neurosurgery for evaluation",
+      "refer to radiation oncology"
+    ],
+    "visit_count": 3,
+    "first_visit": "2020-09-11",
+    "last_visit": "2025-09-08",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 09/11/2020. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 25-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for memory difficulty. Medication: none. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. KPS assessed at 50, declining functional status. This is synthetic test data for development only. Patient synthetic ID: Z2000034.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 11/19/2022. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 25-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for seizure. Medication: ondansetron. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. KPS assessed at 80. This is synthetic test data for development only. Patient synthetic ID: Z2000034.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 09/08/2025. Attending Physician: LEE, SARAH M.D.. Patient is a synthetic 25-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: refer to neurosurgery for evaluation. MRI shows stable residual enhancing mass measuring 2.3 cm. This is synthetic test data for development only. Patient synthetic ID: Z2000034.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 25 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'oligodendroglioma' matches primary_diagnosis: 'oligodendroglioma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'oligodendroglioma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'oligodendroglioma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000036",
+    "age": 23,
+    "sex": "male",
+    "primary_diagnosis": "oligodendroglioma",
+    "all_medications": [
+      "bevacizumab",
+      "dexamethasone",
+      "ondansetron",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "balance difficulty",
+      "fatigue",
+      "memory difficulty",
+      "mild left-sided weakness",
+      "nausea",
+      "seizure"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "continue surveillance MRI",
+      "continue temozolomide",
+      "refer to radiation oncology"
+    ],
+    "visit_count": 7,
+    "first_visit": "2018-11-17",
+    "last_visit": "2025-07-08",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 11/17/2018. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 23-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: bevacizumab. Assessment: clinically stable at this visit. Plan: continue surveillance MRI. This is synthetic test data for development only. Patient synthetic ID: Z2000036.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 05/14/2020. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 23-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: ondansetron. Assessment: clinically stable at this visit. Plan: continue surveillance MRI. Patient reports seizures are well controlled on current medication. This is synthetic test data for development only. Patient synthetic ID: Z2000036.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 05/04/2021. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 23-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for seizure. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. Patient is currently enrolled in a separate immunotherapy trial. This is synthetic test data for development only. Patient synthetic ID: Z2000036.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 10/30/2021. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 23-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: dexamethasone. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. Labs reviewed: CBC and CMP within normal limits. This is synthetic test data for development only. Patient synthetic ID: Z2000036.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 08/02/2024. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 23-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for balance difficulty. Medication: none. Assessment: clinically stable at this visit. Plan: continue temozolomide. Patient reports seizures are well controlled on current medication. This is synthetic test data for development only. Patient synthetic ID: Z2000036.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 12/30/2024. Attending Physician: CHEN, EMILY M.D.. Patient is a synthetic 23-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for memory difficulty. Medication: dexamethasone. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. MRI shows no measurable residual disease. This is synthetic test data for development only. Patient synthetic ID: Z2000036.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 07/08/2025. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 23-year-old male with history of oligodendroglioma. Chief complaint: follow-up evaluation. Interval history notable for fatigue. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: continue surveillance MRI. KPS assessed at 50, declining functional status. This is synthetic test data for development only. Patient synthetic ID: Z2000036.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 23 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'oligodendroglioma' matches primary_diagnosis: 'oligodendroglioma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'oligodendroglioma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'oligodendroglioma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000042",
+    "age": 48,
+    "sex": "male",
+    "primary_diagnosis": "low grade glioma",
+    "all_medications": [
+      "lacosamide",
+      "ondansetron",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "headache",
+      "mild left-sided weakness",
+      "nausea",
+      "visual disturbance"
+    ],
+    "all_plans": [
+      "continue surveillance MRI",
+      "continue temozolomide",
+      "refer to neurosurgery for evaluation",
+      "refer to radiation oncology"
+    ],
+    "visit_count": 5,
+    "first_visit": "2018-04-25",
+    "last_visit": "2025-08-17",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 04/25/2018. Attending Physician: LEE, SARAH M.D.. Patient is a synthetic 48-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for headache. Medication: ondansetron. Assessment: clinically stable at this visit. Plan: continue temozolomide. ECOG performance status 1. This is synthetic test data for development only. Patient synthetic ID: Z2000042.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 09/16/2018. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 48-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: refer to radiation oncology. Labs show elevated liver enzymes, monitoring closely. This is synthetic test data for development only. Patient synthetic ID: Z2000042.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 01/31/2019. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 48-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for visual disturbance. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: continue surveillance MRI. Patient is pregnant, discussed treatment options. This is synthetic test data for development only. Patient synthetic ID: Z2000042.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 10/12/2021. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 48-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: lacosamide. Assessment: clinically stable at this visit. Plan: refer to neurosurgery for evaluation. KPS assessed at 50, declining functional status. This is synthetic test data for development only. Patient synthetic ID: Z2000042.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 08/17/2025. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 48-year-old male with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for visual disturbance. Medication: ondansetron. Assessment: clinically stable at this visit. Plan: refer to neurosurgery for evaluation. Patient reports seizures are well controlled on current medication. This is synthetic test data for development only. Patient synthetic ID: Z2000042.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 48 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  },
+  {
+    "patient_id": "Z2000046",
+    "age": 33,
+    "sex": "female",
+    "primary_diagnosis": "low grade glioma",
+    "all_medications": [
+      "lacosamide",
+      "levetiracetam",
+      "ondansetron",
+      "temozolomide"
+    ],
+    "all_symptoms": [
+      "memory difficulty",
+      "mild left-sided weakness",
+      "nausea"
+    ],
+    "all_plans": [
+      "adjust anticonvulsant dose",
+      "continue surveillance MRI",
+      "follow up in 8 weeks",
+      "repeat labs in 4 weeks"
+    ],
+    "visit_count": 5,
+    "first_visit": "2018-03-31",
+    "last_visit": "2025-10-24",
+    "combined_notes": "Neuro-Oncology Clinic Progress Note. Date of Service: 03/31/2018. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 33-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for memory difficulty. Medication: lacosamide. Assessment: clinically stable at this visit. Plan: adjust anticonvulsant dose. Patient is currently enrolled in a separate immunotherapy trial. This is synthetic test data for development only. Patient synthetic ID: Z2000046.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 04/01/2021. Attending Physician: PATEL, AMIT M.D.. Patient is a synthetic 33-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for memory difficulty. Medication: none. Assessment: clinically stable at this visit. Plan: repeat labs in 4 weeks. Patient is pregnant, discussed treatment options. This is synthetic test data for development only. Patient synthetic ID: Z2000046.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 11/16/2023. Attending Physician: LEE, SARAH M.D.. Patient is a synthetic 33-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for memory difficulty. Medication: temozolomide. Assessment: clinically stable at this visit. Plan: follow up in 8 weeks. KPS assessed at 80. This is synthetic test data for development only. Patient synthetic ID: Z2000046.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 09/20/2024. Attending Physician: SMITH, JOHN M.D.. Patient is a synthetic 33-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for nausea. Medication: ondansetron. Assessment: clinically stable at this visit. Plan: continue surveillance MRI. Patient reports seizures are well controlled on current medication. This is synthetic test data for development only. Patient synthetic ID: Z2000046.\n\nNeuro-Oncology Clinic Progress Note. Date of Service: 10/24/2025. Attending Physician: JOHNSON, DAVID M.D.. Patient is a synthetic 33-year-old female with history of low grade glioma. Chief complaint: follow-up evaluation. Interval history notable for mild left-sided weakness. Medication: levetiracetam. Assessment: clinically stable at this visit. Plan: repeat labs in 4 weeks. This is synthetic test data for development only. Patient synthetic ID: Z2000046.",
+    "rule_results": [
+      {
+        "rule": "age_range",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "Age 33 is within [18, 70]",
+        "description": "Age 18-70 years"
+      },
+      {
+        "rule": "glioma_diagnosis",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+        "description": "Histologically confirmed glioma (WHO grade II-IV)"
+      },
+      {
+        "rule": "prior_temozolomide",
+        "type": "inclusion",
+        "status": "PASS",
+        "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+        "description": "Prior temozolomide treatment"
+      },
+      {
+        "rule": "brain_metastasis",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+        "description": "Brain metastasis from systemic cancer"
+      },
+      {
+        "rule": "meningioma",
+        "type": "exclusion",
+        "status": "PASS",
+        "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+        "description": "Meningioma diagnosis (not a glioma)"
+      }
+    ]
+  }
+]

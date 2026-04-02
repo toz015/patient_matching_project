@@ -1,0 +1,35 @@
+{
+  "trial_id": "SIM-GLIOMA-001",
+  "title": "A Simulated Phase II Trial of Adjuvant Temozolomide in Recurrent Glioma",
+  "disease": "Recurrent Glioma",
+  "brief_title": "Adjuvant Temozolomide in Recurrent Glioma",
+  "brief_summary": "This simulated clinical trial evaluates the efficacy of continued adjuvant temozolomide in patients with recurrent glioma (WHO grade II-IV) who have previously received temozolomide-based chemotherapy.",
+  "diseases_list": ["recurrent glioma", "anaplastic astrocytoma", "glioblastoma", "oligodendroglioma", "low grade glioma"],
+  "drugs_list": ["temozolomide"],
+  "structured_rules": {
+    "inclusion": [
+      {"rule_id": "age_range", "field": "age", "operator": "between", "values": [18, 70], "description": "Age 18-70 years"},
+      {"rule_id": "glioma_diagnosis", "field": "primary_diagnosis", "operator": "contains_any", "values": ["low grade glioma", "anaplastic astrocytoma", "oligodendroglioma", "glioblastoma"], "description": "Histologically confirmed glioma (WHO grade II-IV)"},
+      {"rule_id": "prior_temozolomide", "field": "all_medications", "operator": "contains_any", "values": ["temozolomide"], "description": "Prior temozolomide treatment"}
+    ],
+    "exclusion": [
+      {"rule_id": "brain_metastasis", "field": "primary_diagnosis", "operator": "contains_any", "values": ["brain metastasis", "metastasis"], "description": "Brain metastasis from systemic cancer"},
+      {"rule_id": "meningioma", "field": "primary_diagnosis", "operator": "contains_any", "values": ["meningioma"], "description": "Meningioma diagnosis (not a glioma)"}
+    ]
+  },
+  "llm_criteria": {
+    "inclusion": [
+      "Measurable or evaluable disease on most recent imaging",
+      "Adequate organ function as evidenced by clinical notes",
+      "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2"
+    ],
+    "exclusion": [
+      "Uncontrolled seizures despite adequate anticonvulsant therapy",
+      "Prior treatment with bevacizumab",
+      "Pregnant or nursing",
+      "Concurrent enrollment in another therapeutic clinical trial"
+    ]
+  },
+  "inclusion_criteria": "Age 18-70 years\n\nHistologically confirmed glioma (WHO grade II-IV)\n\nPrior temozolomide treatment\n\nMeasurable or evaluable disease on most recent imaging\n\nAdequate organ function as evidenced by clinical notes\n\nKarnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+  "exclusion_criteria": "Brain metastasis from systemic cancer\n\nMeningioma diagnosis\n\nUncontrolled seizures despite adequate anticonvulsant therapy\n\nPrior treatment with bevacizumab\n\nPregnant or nursing\n\nConcurrent enrollment in another therapeutic clinical trial"
+}
