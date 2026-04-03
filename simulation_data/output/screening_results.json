@@ -1,0 +1,1897 @@
+[
+  {
+    "patient_id": "Z2000011",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 69 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'anaplastic astrocytoma' matches primary_diagnosis: 'anaplastic astrocytoma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'anaplastic astrocytoma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'anaplastic astrocytoma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 69 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            50,
+            62,
+            74
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of anaplastic astrocytoma, which is a type of glioma (WHO grade III).",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            50,
+            62,
+            74
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient has been on temozolomide treatment, indicating prior temozolomide treatment.",
+          "evidence": [
+            6,
+            18
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "not enough information",
+          "reasoning": "There is no direct mention of measurable or evaluable disease on the most recent imaging in the patient notes.",
+          "evidence": []
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "not enough information",
+          "reasoning": "The patient notes do not provide specific information about organ function, but the patient is clinically stable at multiple visits, which may imply adequate organ function.",
+          "evidence": [
+            7,
+            19,
+            31,
+            43,
+            54,
+            66,
+            78
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "not included",
+          "reasoning": "The patient has a KPS of 80 in multiple notes, which is >= 60. However, the ECOG performance status is 3 in some notes, which does not meet the criterion of ECOG 0-2.",
+          "evidence": [
+            9,
+            56,
+            80,
+            33,
+            68
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to brain metastasis from systemic cancer, which is not mentioned in the patient note. The patient has a history of anaplastic astrocytoma, not brain metastasis.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to a meningioma diagnosis, which is not mentioned in the patient note. The patient has a history of anaplastic astrocytoma, not meningioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "excluded",
+          "reasoning": "The patient reports breakthrough seizures despite current anticonvulsant therapy, which suggests uncontrolled seizures.",
+          "evidence": [
+            21
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "excluded",
+          "reasoning": "The patient has been treated with bevacizumab as noted in the medication list.",
+          "evidence": [
+            30,
+            77
+          ]
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "not applicable",
+          "reasoning": "There is no mention of the patient being pregnant or nursing, and given the patient's age and gender, this criterion is not applicable.",
+          "evidence": []
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "not excluded",
+          "reasoning": "There is no mention of concurrent enrollment in another therapeutic clinical trial in the patient note. If the patient were enrolled in another trial, it would likely be documented.",
+          "evidence": []
+        }
+      ],
+      "inclusion_score": 2.0,
+      "exclusion_score": -1.5,
+      "total_score": 0.5,
+      "inclusion_breakdown": {
+        "included": 3,
+        "not applicable": 0,
+        "not enough information": 2,
+        "not included": 1
+      },
+      "exclusion_breakdown": {
+        "not excluded": 1,
+        "not applicable": 3,
+        "not enough information": 0,
+        "excluded": 2
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 2: The patient reports breakthrough seizures despite current anticonvulsant therapy, which suggests uncontrolled seizures.",
+        "Exclusion 3: The patient has been treated with bevacizumab as noted in the medication list."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "MEDIUM"
+  },
+  {
+    "patient_id": "Z2000016",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 18 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'oligodendroglioma' matches primary_diagnosis: 'oligodendroglioma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'oligodendroglioma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'oligodendroglioma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 18 years old, which falls within the required age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            51,
+            63,
+            74
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of oligodendroglioma, which is a type of glioma and fits the requirement of having a histologically confirmed glioma (WHO grade II-IV).",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            51,
+            63,
+            74
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient has been on temozolomide, which indicates prior temozolomide treatment.",
+          "evidence": [
+            18
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "not enough information",
+          "reasoning": "There is no direct mention of measurable or evaluable disease on the most recent imaging in the patient notes.",
+          "evidence": []
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "not included",
+          "reasoning": "The patient has elevated liver enzymes, which may indicate inadequate organ function.",
+          "evidence": [
+            80
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "not included",
+          "reasoning": "The patient's KPS is assessed at 50, and ECOG is 3, both indicating a performance status below the required threshold.",
+          "evidence": [
+            9,
+            21,
+            57
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as the patient has a history of oligodendroglioma, not brain metastasis from systemic cancer.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as the patient has a history of oligodendroglioma, not meningioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "not excluded",
+          "reasoning": "The patient has a history of seizures and is on anticonvulsant medication, but there is no indication that the seizures are uncontrolled. The note mentions adjusting anticonvulsant doses, which suggests management rather than uncontrolled seizures.",
+          "evidence": [
+            5,
+            32,
+            44
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "excluded",
+          "reasoning": "The patient has been treated with bevacizumab, which meets the exclusion criterion.",
+          "evidence": [
+            42
+          ]
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "excluded",
+          "reasoning": "The patient is noted to be pregnant, which meets the exclusion criterion.",
+          "evidence": [
+            33,
+            45
+          ]
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "not excluded",
+          "reasoning": "There is no mention of concurrent enrollment in another therapeutic clinical trial in the patient note. It is possible that such information could be missing if true, but given the detailed nature of the notes, it is unlikely.",
+          "evidence": []
+        }
+      ],
+      "inclusion_score": 1.0,
+      "exclusion_score": -1.0,
+      "total_score": 0.0,
+      "inclusion_breakdown": {
+        "included": 3,
+        "not applicable": 0,
+        "not enough information": 1,
+        "not included": 2
+      },
+      "exclusion_breakdown": {
+        "not excluded": 2,
+        "not applicable": 2,
+        "not enough information": 0,
+        "excluded": 2
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 3: The patient has been treated with bevacizumab, which meets the exclusion criterion.",
+        "Exclusion 4: The patient is noted to be pregnant, which meets the exclusion criterion."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "MEDIUM"
+  },
+  {
+    "patient_id": "Z2000023",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 38 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'glioblastoma' matches primary_diagnosis: 'glioblastoma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'glioblastoma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'glioblastoma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 38 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            51
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of glioblastoma, which is a type of glioma (WHO grade IV).",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            51
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient is currently on temozolomide, indicating prior treatment with this medication.",
+          "evidence": [
+            6,
+            18,
+            30,
+            42
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "not enough information",
+          "reasoning": "There is no mention of measurable or evaluable disease on the most recent imaging in the patient note.",
+          "evidence": []
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "not enough information",
+          "reasoning": "The patient has elevated liver enzymes, which may indicate inadequate organ function, but it is being monitored closely.",
+          "evidence": [
+            9
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "included",
+          "reasoning": "The patient has an ECOG performance status of 1, which is within the required range of 0-2.",
+          "evidence": [
+            21,
+            33
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to brain metastasis from systemic cancer, which is not mentioned in the patient note. The patient has a history of glioblastoma, not brain metastasis.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to a meningioma diagnosis, which is not mentioned in the patient note. The patient has a history of glioblastoma, not meningioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "excluded",
+          "reasoning": "The patient reports breakthrough seizures despite current anticonvulsant therapy, indicating uncontrolled seizures.",
+          "evidence": [
+            45
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "excluded",
+          "reasoning": "The patient was planned to start bevacizumab, indicating prior treatment with bevacizumab.",
+          "evidence": [
+            32
+          ]
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "excluded",
+          "reasoning": "The patient is noted to be pregnant, which meets the exclusion criterion.",
+          "evidence": [
+            57
+          ]
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "not enough information",
+          "reasoning": "There is no mention of concurrent enrollment in another therapeutic clinical trial in the patient note. It is possible that a good patient note might miss this information, so there is not enough information.",
+          "evidence": []
+        }
+      ],
+      "inclusion_score": 4.0,
+      "exclusion_score": -5.0,
+      "total_score": -1.0,
+      "inclusion_breakdown": {
+        "included": 4,
+        "not applicable": 0,
+        "not enough information": 2,
+        "not included": 0
+      },
+      "exclusion_breakdown": {
+        "not excluded": 0,
+        "not applicable": 2,
+        "not enough information": 1,
+        "excluded": 3
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 2: The patient reports breakthrough seizures despite current anticonvulsant therapy, indicating uncontrolled seizures.",
+        "Exclusion 3: The patient was planned to start bevacizumab, indicating prior treatment with bevacizumab.",
+        "Exclusion 4: The patient is noted to be pregnant, which meets the exclusion criterion."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "LOW"
+  },
+  {
+    "patient_id": "Z2000029",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 63 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 63 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            14,
+            26,
+            38,
+            49,
+            61,
+            73
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of low grade glioma, which is a WHO grade II glioma.",
+          "evidence": [
+            3,
+            14,
+            26,
+            38,
+            49,
+            61,
+            73
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient is currently on temozolomide, indicating prior treatment with temozolomide.",
+          "evidence": [
+            64
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "included",
+          "reasoning": "The most recent MRI shows a stable residual enhancing mass measuring 2.3 cm, which is measurable disease.",
+          "evidence": [
+            79
+          ]
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "included",
+          "reasoning": "The clinical notes mention that CBC and CMP are within normal limits, indicating adequate organ function.",
+          "evidence": [
+            67
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "not included",
+          "reasoning": "The patient has an ECOG performance status of 3, which does not meet the requirement of ECOG 0-2.",
+          "evidence": [
+            20
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as the patient has a history of low grade glioma, not brain metastasis from systemic cancer.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as the patient has a history of low grade glioma, not meningioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "excluded",
+          "reasoning": "The patient reports breakthrough seizures despite current anticonvulsant therapy, indicating uncontrolled seizures.",
+          "evidence": [
+            55
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "excluded",
+          "reasoning": "The patient has been treated with bevacizumab as noted in the medication list.",
+          "evidence": [
+            8,
+            52
+          ]
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "not excluded",
+          "reasoning": "There is no information in the patient note about pregnancy or nursing status. However, given the patient's age of 63, it is unlikely she is pregnant or nursing.",
+          "evidence": [
+            3,
+            14,
+            26,
+            38,
+            49,
+            61,
+            73
+          ]
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "not excluded",
+          "reasoning": "There is no mention of concurrent enrollment in another therapeutic clinical trial in the patient note. It is unlikely that such information would be omitted if true.",
+          "evidence": []
+        }
+      ],
+      "inclusion_score": 4.0,
+      "exclusion_score": -1.0,
+      "total_score": 3.0,
+      "inclusion_breakdown": {
+        "included": 5,
+        "not applicable": 0,
+        "not enough information": 0,
+        "not included": 1
+      },
+      "exclusion_breakdown": {
+        "not excluded": 2,
+        "not applicable": 2,
+        "not enough information": 0,
+        "excluded": 2
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 2: The patient reports breakthrough seizures despite current anticonvulsant therapy, indicating uncontrolled seizures.",
+        "Exclusion 3: The patient has been treated with bevacizumab as noted in the medication list."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "HIGH"
+  },
+  {
+    "patient_id": "Z2000030",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 26 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 26 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of low grade glioma, which is a WHO grade II glioma.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient is currently on temozolomide and has been on it in previous visits, indicating prior treatment with temozolomide.",
+          "evidence": [
+            6,
+            18,
+            42
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "included",
+          "reasoning": "The most recent MRI shows a stable residual enhancing mass measuring 2.3 cm, which is a measurable disease.",
+          "evidence": [
+            45
+          ]
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "included",
+          "reasoning": "There is no direct evidence of adequate organ function in the clinical notes. However, the patient is clinically stable, which might imply adequate organ function. If organ function was inadequate, it would likely be mentioned.",
+          "evidence": [
+            7,
+            19,
+            31,
+            43
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "not included",
+          "reasoning": "The patient's KPS is assessed at 50, which is below the required KPS of >= 60.",
+          "evidence": [
+            9
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to brain metastasis from systemic cancer, which is not mentioned in the patient note. The patient has a history of low grade glioma, not brain metastasis.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to a meningioma diagnosis, which is not mentioned in the patient note. The patient has a history of low grade glioma, not meningioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "excluded",
+          "reasoning": "The patient reports breakthrough seizures despite current anticonvulsant therapy, indicating uncontrolled seizures.",
+          "evidence": [
+            33
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "not excluded",
+          "reasoning": "There is no mention of prior treatment with bevacizumab in the patient note. If the patient had received such treatment, it would likely be documented.",
+          "evidence": []
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "not applicable",
+          "reasoning": "The patient is a 26-year-old male, so the criterion regarding being pregnant or nursing is not applicable.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39
+          ]
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "excluded",
+          "reasoning": "The patient is currently enrolled in a separate immunotherapy trial, which means concurrent enrollment in another therapeutic clinical trial.",
+          "evidence": [
+            21
+          ]
+        }
+      ],
+      "inclusion_score": 4.0,
+      "exclusion_score": -1.5,
+      "total_score": 2.5,
+      "inclusion_breakdown": {
+        "included": 5,
+        "not applicable": 0,
+        "not enough information": 0,
+        "not included": 1
+      },
+      "exclusion_breakdown": {
+        "not excluded": 1,
+        "not applicable": 3,
+        "not enough information": 0,
+        "excluded": 2
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 2: The patient reports breakthrough seizures despite current anticonvulsant therapy, indicating uncontrolled seizures.",
+        "Exclusion 5: The patient is currently enrolled in a separate immunotherapy trial, which means concurrent enrollment in another therapeutic clinical trial."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "HIGH"
+  },
+  {
+    "patient_id": "Z2000031",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 67 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 67 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of low grade glioma, which is a WHO grade II glioma.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient is currently on temozolomide, indicating prior treatment with this medication.",
+          "evidence": [
+            18,
+            30,
+            44
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "included",
+          "reasoning": "The MRI shows a stable residual enhancing mass measuring 2.3 cm, which is measurable disease.",
+          "evidence": [
+            9
+          ]
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "included",
+          "reasoning": "There is no direct evidence of adequate organ function, but the patient is clinically stable at each visit, which suggests adequate organ function.",
+          "evidence": [
+            7,
+            19,
+            31,
+            43
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "included",
+          "reasoning": "There is no direct mention of Karnofsky Performance Status or ECOG score, but the patient is clinically stable and able to attend follow-up evaluations, suggesting a KPS >= 60 or ECOG 0-2.",
+          "evidence": [
+            7,
+            19,
+            31,
+            43
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not excluded",
+          "reasoning": "The patient note does not mention brain metastasis from systemic cancer. If the patient had such a condition, it would likely be documented in the note.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not excluded",
+          "reasoning": "The patient note does not mention a diagnosis of meningioma. If the patient had such a diagnosis, it would likely be documented in the note.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "not excluded",
+          "reasoning": "The patient reports that seizures are well controlled on current medication, indicating that seizures are not uncontrolled.",
+          "evidence": [
+            21,
+            45
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "not excluded",
+          "reasoning": "The patient note does not mention prior treatment with bevacizumab. If the patient had such treatment, it would likely be documented in the note.",
+          "evidence": []
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "excluded",
+          "reasoning": "The patient is noted to be pregnant, which meets the exclusion criterion.",
+          "evidence": [
+            33
+          ]
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "not excluded",
+          "reasoning": "The patient note does not mention concurrent enrollment in another therapeutic clinical trial. If the patient were enrolled in another trial, it would likely be documented in the note.",
+          "evidence": []
+        }
+      ],
+      "inclusion_score": 6.0,
+      "exclusion_score": 3.0,
+      "total_score": 9.0,
+      "inclusion_breakdown": {
+        "included": 6,
+        "not applicable": 0,
+        "not enough information": 0,
+        "not included": 0
+      },
+      "exclusion_breakdown": {
+        "not excluded": 5,
+        "not applicable": 0,
+        "not enough information": 0,
+        "excluded": 1
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 4: The patient is noted to be pregnant, which meets the exclusion criterion."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "HIGH"
+  },
+  {
+    "patient_id": "Z2000033",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 56 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'glioblastoma' matches primary_diagnosis: 'glioblastoma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'glioblastoma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'glioblastoma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 56 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of glioblastoma, which is a type of glioma (WHO grade IV).",
+          "evidence": [
+            3,
+            15,
+            27
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient is currently on temozolomide and has a history of temozolomide treatment.",
+          "evidence": [
+            30,
+            32
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "not enough information",
+          "reasoning": "There is no mention of measurable or evaluable disease on the most recent imaging in the patient note.",
+          "evidence": []
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "included",
+          "reasoning": "The clinical notes mention that the CBC and CMP are within normal limits, suggesting adequate organ function.",
+          "evidence": [
+            33
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "not included",
+          "reasoning": "The patient's Karnofsky Performance Status (KPS) is assessed at 50, which is below the required 60.",
+          "evidence": [
+            21
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The criterion is not applicable as it refers to brain metastasis from systemic cancer, which is not mentioned in the patient note. The patient has glioblastoma, not brain metastasis from another cancer.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The criterion is not applicable as it refers to a meningioma diagnosis, which is not mentioned in the patient note. The patient has glioblastoma, not meningioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "not excluded",
+          "reasoning": "The patient note mentions anticonvulsant dose adjustment (sentence 20), but there is no mention of uncontrolled seizures. If the patient had uncontrolled seizures, it would likely be noted, so we assume the seizures are controlled.",
+          "evidence": [
+            20
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "excluded",
+          "reasoning": "The patient has been treated with bevacizumab, as mentioned in sentences 6 and 18. This meets the exclusion criterion of prior treatment with bevacizumab.",
+          "evidence": [
+            6,
+            18
+          ]
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "excluded",
+          "reasoning": "The patient note mentions the patient is pregnant in sentence 9, which meets the exclusion criterion of being pregnant or nursing.",
+          "evidence": [
+            9
+          ]
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "not excluded",
+          "reasoning": "There is no mention of concurrent enrollment in another therapeutic clinical trial in the patient note. If the patient were enrolled in another trial, it would likely be noted, so we assume the patient is not concurrently enrolled in another trial.",
+          "evidence": []
+        }
+      ],
+      "inclusion_score": 3.0,
+      "exclusion_score": -1.0,
+      "total_score": 2.0,
+      "inclusion_breakdown": {
+        "included": 4,
+        "not applicable": 0,
+        "not enough information": 1,
+        "not included": 1
+      },
+      "exclusion_breakdown": {
+        "not excluded": 2,
+        "not applicable": 2,
+        "not enough information": 0,
+        "excluded": 2
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 3: The patient has been treated with bevacizumab, as mentioned in sentences 6 and 18. This meets the exclusion criterion of prior treatment with bevacizumab.",
+        "Exclusion 4: The patient note mentions the patient is pregnant in sentence 9, which meets the exclusion criterion of being pregnant or nursing."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "MEDIUM"
+  },
+  {
+    "patient_id": "Z2000034",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 25 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'oligodendroglioma' matches primary_diagnosis: 'oligodendroglioma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'oligodendroglioma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'oligodendroglioma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 25 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of oligodendroglioma, which is a type of glioma and falls under WHO grade II-IV.",
+          "evidence": [
+            3,
+            15,
+            27
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient is currently on temozolomide, indicating prior temozolomide treatment.",
+          "evidence": [
+            30
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "included",
+          "reasoning": "The most recent MRI shows a stable residual enhancing mass measuring 2.3 cm, indicating measurable disease.",
+          "evidence": [
+            33
+          ]
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "included",
+          "reasoning": "There is no direct evidence of adequate organ function, but the patient is clinically stable at each visit, which may imply adequate organ function.",
+          "evidence": [
+            7,
+            19,
+            31
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "included",
+          "reasoning": "The most recent KPS is 80, which is greater than or equal to 60.",
+          "evidence": [
+            21
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The criterion is not applicable as it concerns brain metastasis from systemic cancer, which is not mentioned in the patient note. The patient has a history of oligodendroglioma, not systemic cancer.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The criterion is not applicable as it concerns a diagnosis of meningioma, which is not mentioned in the patient note. The patient has a history of oligodendroglioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "not excluded",
+          "reasoning": "The patient note mentions a history of seizures (sentence 17) and the plan to adjust anticonvulsant dose (sentence 8), but there is no indication that the seizures are uncontrolled despite adequate therapy. The patient is described as clinically stable in multiple visits.",
+          "evidence": [
+            8,
+            17
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "not excluded",
+          "reasoning": "There is no mention of prior treatment with bevacizumab in the patient note. If the patient had received such a treatment, it would likely be documented.",
+          "evidence": []
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "not applicable",
+          "reasoning": "The criterion is not applicable as it concerns pregnancy or nursing, which is not relevant for a male patient.",
+          "evidence": []
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "not excluded",
+          "reasoning": "There is no mention of concurrent enrollment in another therapeutic clinical trial in the patient note. If the patient were enrolled in another trial, it would likely be documented.",
+          "evidence": []
+        }
+      ],
+      "inclusion_score": 6.0,
+      "exclusion_score": 4.5,
+      "total_score": 10.5,
+      "inclusion_breakdown": {
+        "included": 6,
+        "not applicable": 0,
+        "not enough information": 0,
+        "not included": 0
+      },
+      "exclusion_breakdown": {
+        "not excluded": 3,
+        "not applicable": 3,
+        "not enough information": 0,
+        "excluded": 0
+      },
+      "is_eligible": true,
+      "disqualifying_criteria": []
+    },
+    "final_decision": "ELIGIBLE",
+    "confidence": "HIGH"
+  },
+  {
+    "patient_id": "Z2000036",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 23 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'oligodendroglioma' matches primary_diagnosis: 'oligodendroglioma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'oligodendroglioma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'oligodendroglioma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 23 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            14,
+            26,
+            38,
+            50,
+            62,
+            74
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of oligodendroglioma, which is a type of glioma (WHO grade II-IV).",
+          "evidence": [
+            3,
+            14,
+            26,
+            38,
+            50,
+            62,
+            74
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient has been on temozolomide treatment, as mentioned in the notes.",
+          "evidence": [
+            29,
+            55,
+            77
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "not included",
+          "reasoning": "The most recent MRI shows no measurable residual disease, which suggests no measurable or evaluable disease.",
+          "evidence": [
+            68
+          ]
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "included",
+          "reasoning": "The clinical notes mention that CBC and CMP are within normal limits, indicating adequate organ function.",
+          "evidence": [
+            44
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "not included",
+          "reasoning": "The patient's KPS is assessed at 50, which is below the required KPS of >= 60.",
+          "evidence": [
+            80
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not excluded",
+          "reasoning": "The patient note does not mention brain metastasis from systemic cancer. If the patient had such a condition, it would likely be documented in the note.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The patient has a history of oligodendroglioma, not meningioma. There is no mention of meningioma in the patient note.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "not excluded",
+          "reasoning": "The patient reports that seizures are well controlled on current medication, indicating that seizures are not uncontrolled.",
+          "evidence": [
+            20,
+            56
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "excluded",
+          "reasoning": "The patient has been treated with bevacizumab, which is mentioned in the medication history.",
+          "evidence": [
+            6
+          ]
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "not applicable",
+          "reasoning": "There is no mention of the patient being pregnant or nursing. Given the patient is a 23-year-old male, this criterion is not applicable.",
+          "evidence": []
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "excluded",
+          "reasoning": "The patient is currently enrolled in a separate immunotherapy trial, which is mentioned in the note.",
+          "evidence": [
+            32
+          ]
+        }
+      ],
+      "inclusion_score": 2.0,
+      "exclusion_score": -1.0,
+      "total_score": 1.0,
+      "inclusion_breakdown": {
+        "included": 4,
+        "not applicable": 0,
+        "not enough information": 0,
+        "not included": 2
+      },
+      "exclusion_breakdown": {
+        "not excluded": 2,
+        "not applicable": 2,
+        "not enough information": 0,
+        "excluded": 2
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 3: The patient has been treated with bevacizumab, which is mentioned in the medication history.",
+        "Exclusion 5: The patient is currently enrolled in a separate immunotherapy trial, which is mentioned in the note."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "HIGH"
+  },
+  {
+    "patient_id": "Z2000042",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 48 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 48 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            51
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of low grade glioma, which is a WHO grade II glioma.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            51
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient is currently on temozolomide, indicating prior treatment with this medication.",
+          "evidence": [
+            8,
+            18,
+            30
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "not enough information",
+          "reasoning": "There is no direct mention of measurable or evaluable disease on imaging in the notes. If this were true, it is possible that the notes might not mention it explicitly.",
+          "evidence": []
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "not included",
+          "reasoning": "The notes mention elevated liver enzymes, which may indicate inadequate organ function.",
+          "evidence": [
+            21
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "not included",
+          "reasoning": "The patient's KPS is assessed at 50, which is below the required 60.",
+          "evidence": [
+            45
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to brain metastasis from systemic cancer, and the patient has a history of low grade glioma, not systemic cancer.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to a meningioma diagnosis, and the patient has a history of low grade glioma, not meningioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "not excluded",
+          "reasoning": "The patient reports that seizures are well controlled on current medication, indicating that seizures are not uncontrolled.",
+          "evidence": [
+            57
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "not excluded",
+          "reasoning": "There is no mention of prior treatment with bevacizumab in the patient note. If the patient had received such a treatment, it would likely be documented.",
+          "evidence": []
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "not excluded",
+          "reasoning": "The patient is noted to be male, and there is no indication of pregnancy or nursing. The mention of pregnancy in sentence 33 is likely an error as the patient is male.",
+          "evidence": [
+            3,
+            33
+          ]
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "not excluded",
+          "reasoning": "There is no mention of concurrent enrollment in another therapeutic clinical trial in the patient note. If the patient were enrolled in another trial, it would likely be documented.",
+          "evidence": []
+        }
+      ],
+      "inclusion_score": 1.0,
+      "exclusion_score": 5.0,
+      "total_score": 6.0,
+      "inclusion_breakdown": {
+        "included": 3,
+        "not applicable": 0,
+        "not enough information": 1,
+        "not included": 2
+      },
+      "exclusion_breakdown": {
+        "not excluded": 4,
+        "not applicable": 2,
+        "not enough information": 0,
+        "excluded": 0
+      },
+      "is_eligible": true,
+      "disqualifying_criteria": []
+    },
+    "final_decision": "ELIGIBLE",
+    "confidence": "MEDIUM"
+  },
+  {
+    "patient_id": "Z2000046",
+    "structured_filter": {
+      "passed": true,
+      "rule_results": [
+        {
+          "rule": "age_range",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "Age 33 is within [18, 70]",
+          "description": "Age 18-70 years"
+        },
+        {
+          "rule": "glioma_diagnosis",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'low grade glioma' matches primary_diagnosis: 'low grade glioma'",
+          "description": "Histologically confirmed glioma (WHO grade II-IV)"
+        },
+        {
+          "rule": "prior_temozolomide",
+          "type": "inclusion",
+          "status": "PASS",
+          "reason": "'temozolomide' found in all_medications: 'temozolomide'",
+          "description": "Prior temozolomide treatment"
+        },
+        {
+          "rule": "brain_metastasis",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['brain metastasis', 'metastasis']",
+          "description": "Brain metastasis from systemic cancer"
+        },
+        {
+          "rule": "meningioma",
+          "type": "exclusion",
+          "status": "PASS",
+          "reason": "Not excluded: 'low grade glioma' does not match any of ['meningioma']",
+          "description": "Meningioma diagnosis (not a glioma)"
+        }
+      ]
+    },
+    "llm_screening": {
+      "inclusion_results": [
+        {
+          "criterion": "Age 18-70 years",
+          "label": "included",
+          "reasoning": "The patient is 33 years old, which falls within the age range of 18-70 years.",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            51
+          ]
+        },
+        {
+          "criterion": "Histologically confirmed glioma (WHO grade II-IV)",
+          "label": "included",
+          "reasoning": "The patient has a history of low grade glioma, which is a type of glioma (WHO grade II).",
+          "evidence": [
+            3,
+            15,
+            27,
+            39,
+            51
+          ]
+        },
+        {
+          "criterion": "Prior temozolomide treatment",
+          "label": "included",
+          "reasoning": "The patient is currently on temozolomide, indicating prior temozolomide treatment.",
+          "evidence": [
+            30
+          ]
+        },
+        {
+          "criterion": "Measurable or evaluable disease on most recent imaging",
+          "label": "not enough information",
+          "reasoning": "There is no mention of measurable or evaluable disease on the most recent imaging in the patient note.",
+          "evidence": []
+        },
+        {
+          "criterion": "Adequate organ function as evidenced by clinical notes",
+          "label": "not enough information",
+          "reasoning": "The patient note does not provide specific information about organ function, but the patient is clinically stable.",
+          "evidence": [
+            7,
+            19,
+            31,
+            43,
+            55
+          ]
+        },
+        {
+          "criterion": "Karnofsky Performance Status (KPS) >= 60 or ECOG 0-2",
+          "label": "included",
+          "reasoning": "The patient's KPS is assessed at 80, which is >= 60.",
+          "evidence": [
+            33
+          ]
+        }
+      ],
+      "exclusion_results": [
+        {
+          "criterion": "Brain metastasis from systemic cancer",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to brain metastasis from systemic cancer, which is not mentioned in the patient note. The patient has a history of low grade glioma, not brain metastasis.",
+          "evidence": []
+        },
+        {
+          "criterion": "Meningioma diagnosis",
+          "label": "not applicable",
+          "reasoning": "The exclusion criterion is not applicable as it pertains to a diagnosis of meningioma, which is not mentioned in the patient note. The patient has a history of low grade glioma, not meningioma.",
+          "evidence": []
+        },
+        {
+          "criterion": "Uncontrolled seizures despite adequate anticonvulsant therapy",
+          "label": "not excluded",
+          "reasoning": "The patient reports that seizures are well controlled on current medication, indicating that seizures are not uncontrolled despite adequate anticonvulsant therapy.",
+          "evidence": [
+            45
+          ]
+        },
+        {
+          "criterion": "Prior treatment with bevacizumab",
+          "label": "not excluded",
+          "reasoning": "There is no mention of prior treatment with bevacizumab in the patient note. If the patient had received such a treatment, it would likely be documented due to its significance.",
+          "evidence": []
+        },
+        {
+          "criterion": "Pregnant or nursing",
+          "label": "excluded",
+          "reasoning": "The patient was noted to be pregnant in a previous note, which would exclude her from the trial.",
+          "evidence": [
+            21
+          ]
+        },
+        {
+          "criterion": "Concurrent enrollment in another therapeutic clinical trial",
+          "label": "excluded",
+          "reasoning": "The patient is currently enrolled in a separate immunotherapy trial, which means she is concurrently enrolled in another therapeutic clinical trial.",
+          "evidence": [
+            9
+          ]
+        }
+      ],
+      "inclusion_score": 4.0,
+      "exclusion_score": -1.0,
+      "total_score": 3.0,
+      "inclusion_breakdown": {
+        "included": 4,
+        "not applicable": 0,
+        "not enough information": 2,
+        "not included": 0
+      },
+      "exclusion_breakdown": {
+        "not excluded": 2,
+        "not applicable": 2,
+        "not enough information": 0,
+        "excluded": 2
+      },
+      "is_eligible": false,
+      "disqualifying_criteria": [
+        "Exclusion 4: The patient was noted to be pregnant in a previous note, which would exclude her from the trial.",
+        "Exclusion 5: The patient is currently enrolled in a separate immunotherapy trial, which means she is concurrently enrolled in another therapeutic clinical trial."
+      ]
+    },
+    "final_decision": "INELIGIBLE",
+    "confidence": "MEDIUM"
+  }
+]
