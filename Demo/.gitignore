@@ -1,9 +1,0 @@
-# Environment variables (keep API keys safe)
-.env
-
-# Python
-__pycache__/
-*.pyc
-
-# Jupyter
-.ipynb_checkpoints/
