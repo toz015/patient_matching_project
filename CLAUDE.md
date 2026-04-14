@@ -10,10 +10,15 @@ TrialGPT — an LLM-based clinical trial patient matching system (NIH/NLM resear
 
 ```bash
 # Requires Python 3.9+
-# Root-level deps (lightweight, for Demo scripts)
+# Create local venv (ignored by git)
+python3 -m venv .venv
+source .venv/bin/activate
+
+# Root-level deps (lightweight, used by simulation_data/ scripts)
 pip install -r requirements.txt
 
 # Full TrialGPT deps (ML/NLP stack: torch, transformers, faiss, etc.)
+# Only needed when running the TrialGPT pipeline directly.
 pip install -r TrialGPT/requirements.txt
 
 # Azure OpenAI credentials (required for all pipeline stages)
@@ -65,9 +70,10 @@ SIGIR dataset is pre-included in `TrialGPT/dataset/sigir/`.
 
 ### Other Components
 
-- **Demo/** — Jupyter notebooks for patient matching demos and synthetic patient generation (`patient_history_generate.py` creates oncology patient records)
+- **simulation_data/** — Active working area for the Part I screening pipeline. Contains `run_pipeline.py` (orchestrator), `patient_record_generation.py` (synthetic oncology patient generator), `data_cleaning.py`, `structured_filter.py`, `reverse_trialgpt.py`, and `pipeline_demo.ipynb`. Outputs land in `simulation_data/output/` (gitignored).
 - **Matching_PSM/** — Propensity score matching analysis (separate statistical approach)
-- **PPT_present/** — Presentation materials
+- **PPT_present/** — Presentation materials and reference PDFs
+- **docs/superpowers/** — Design specs and implementation plans
 
 ### Key Data Flow
 
